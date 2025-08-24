@@ -1,0 +1,50 @@
+body{
+    background: #2A5D5A;
+}
+.website_title{
+ background: #311313;
+  width: 591px;
+padding: 25px 0;
+text-align: center;
+ margin: 31px auto 0;
+color: white;
+}
+*{
+ margin: 0; padding: 0; box-sizing: border-box;  
+}
+.website_title > h1{
+ font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+}
+.green{
+width: 896px;
+height: 259px;
+margin: 20px 0px;
+background-color: aqua;
+}
+.container_s{
+background-color: black; border: 10px solid orangered;
+width: 1000px;
+height: 638px;
+padding: 16px 0px;
+margin: 17px auto 83px;
+}
+.g2{
+ width: 896px;height: 259px; background-color: aqua;  
+}
+.green > p{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+}
+.g2> p{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+
+
+}
